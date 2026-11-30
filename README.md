@@ -3,7 +3,7 @@
 </p>
 
 
-# Ejecutar en desarrollo (backend utilizando Postgres)
+# Whats Next Task Manager Steps Development
 
 1. Clonar Repositorio
 2. Ejecutar

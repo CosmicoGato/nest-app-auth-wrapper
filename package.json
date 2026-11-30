@@ -1,8 +1,8 @@
 {
-  "name": "nest-app-auth-wrapper",
+  "name": "whats-next-task-manager-backend",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "Easy usage Task Manager for Projects & more!",
+  "author": "Roberto Santizo",
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
